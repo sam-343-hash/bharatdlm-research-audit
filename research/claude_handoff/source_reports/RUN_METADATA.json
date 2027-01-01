@@ -1,0 +1,36 @@
+{
+  "branch": "codex/bharatdlm-rapid-improvement",
+  "base_commit": "9498789bfce3dba2cdcb6b03aad2406b4095eab7",
+  "python": "3.12.14",
+  "torch": "2.14.1",
+  "numpy": "2.2.6",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "cpu_count": 8,
+  "device": "CPU",
+  "cuda_available": false,
+  "mps_available": false,
+  "checkpoint_sha256": {
+    "research/one_day_model_rescue/128h_4l/seed13.pt": "dca6f5d989441f142bec171bc9095bcfe0d03a6b59b99aca9b65e213718b31cf",
+    "research/one_day_model_rescue/128h_4l/seed21.pt": "5ffb27a4c8e7e18d3730eaf436dff3ddef88bed7861b8121c73f785b89042f74",
+    "research/one_day_model_rescue/128h_4l/seed42.pt": "eb7502b94077f42f18d7ac45c41e44bd96840dd53eea56f06b96304226f0fbfc"
+  },
+  "training_manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+  "common_span_mask_manifest_sha256": "cfbb8d0e5d6239f7fec49b91af7831214c7af4cae39ab4271ad567d39533cbe9",
+  "records": 1686,
+  "masked_codepoints_per_seed": 8326,
+  "training_seeds": [
+    13,
+    21,
+    42
+  ],
+  "mask_seed": 202,
+  "test_scored": false,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261231,
+  "commands": [
+    "/private/tmp/bharatdlm-rapid-venv/bin/python research/bharatdlm_rapid_improvement/diagnose_saved_predictions.py",
+    "/private/tmp/bharatdlm-rapid-venv/bin/python research/bharatdlm_rapid_improvement/run_margin_decoders.py",
+    "/private/tmp/bharatdlm-rapid-venv/bin/python research/bharatdlm_rapid_improvement/run_character_context_reranker.py",
+    "/private/tmp/bharatdlm-rapid-venv/bin/python -m unittest research/bharatdlm_rapid_improvement.test_decoders -v"
+  ]
+}

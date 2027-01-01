@@ -1,0 +1,70 @@
+{
+  "full_manifest_sha256": "08ca1a4dfa9ab095a9ebfed6176bb24a29be06d6c9bb0c12f0fdb683758eef77",
+  "common_span_mask_manifest_sha256": "cfbb8d0e5d6239f7fec49b91af7831214c7af4cae39ab4271ad567d39533cbe9",
+  "full_manifest_rows": 33710,
+  "dev_mask_records": 1686,
+  "masked_codepoints_per_seed": 8326,
+  "training_seed_count": 3,
+  "methods_per_decoder_seed": [
+    "entropy_confidence_recomputed",
+    "genuine_margin_order",
+    "greedy_argmax_baseline"
+  ],
+  "decoder_record_rows": {
+    "13:entropy_confidence_recomputed": 1686,
+    "13:genuine_margin_order": 1686,
+    "13:greedy_argmax_baseline": 1686,
+    "21:entropy_confidence_recomputed": 1686,
+    "21:genuine_margin_order": 1686,
+    "21:greedy_argmax_baseline": 1686,
+    "42:entropy_confidence_recomputed": 1686,
+    "42:genuine_margin_order": 1686,
+    "42:greedy_argmax_baseline": 1686
+  },
+  "decoder_duplicate_keys": 0,
+  "candidate_rows": 24978,
+  "candidate_duplicate_keys": 0,
+  "candidate_rank_mismatches_vs_saved_logits": 0,
+  "reranker_oof_rows": 5058,
+  "folds": [
+    {
+      "heldout_source_group_fold": "0",
+      "selected_alpha": "0.0",
+      "beam_width": "32",
+      "candidate_top_k": "5"
+    },
+    {
+      "heldout_source_group_fold": "1",
+      "selected_alpha": "0.0",
+      "beam_width": "32",
+      "candidate_top_k": "5"
+    },
+    {
+      "heldout_source_group_fold": "2",
+      "selected_alpha": "0.0",
+      "beam_width": "32",
+      "candidate_top_k": "5"
+    },
+    {
+      "heldout_source_group_fold": "3",
+      "selected_alpha": "0.0",
+      "beam_width": "32",
+      "candidate_top_k": "5"
+    },
+    {
+      "heldout_source_group_fold": "4",
+      "selected_alpha": "0.0",
+      "beam_width": "32",
+      "candidate_top_k": "5"
+    }
+  ],
+  "all_mask_records_are_dev": true,
+  "unmatched_mask_ids": [],
+  "non_dev_mask_ids": [],
+  "mask_record_source_group_mismatches": [],
+  "target_span_mismatches": [],
+  "group_split_violations": [],
+  "bare_group_ids_cross_datasets": {},
+  "test_scored": false,
+  "passed": true
+}
